@@ -1,3 +1,4 @@
+``` bash
 Power ON
    ↓
 UEFI firmware runs
@@ -9,3 +10,4 @@ UEFI loads bootloader from ESP
 Bootloader loads OS kernel
    ↓
 OS starts running
+```
